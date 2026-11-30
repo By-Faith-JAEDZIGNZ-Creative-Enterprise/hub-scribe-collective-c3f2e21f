@@ -41,6 +41,86 @@ export const categories = [
 export const stories: Story[] = [
   // ── ORIGINAL FEATURE STORIES ──
   {
+    id: "260",
+    title: "Incoming Hattiesburg Firefighters Set New Records and Strengthen Public Safety Across the City",
+    excerpt: "Eleven recruits graduated from the Hattiesburg Fire Academy with the highest classroom average in the department's modern history, bringing the department to full staffing.",
+    category: "community",
+    author: "Hattiesburg Hub Staff",
+    date: "November 30, 2026",
+    image: "/__l5e/assets-v1/d814aa34-0bd2-4ecc-af84-995378953a14/hattiesburg-fire-recruits-2.jpg",
+    images: ["/__l5e/assets-v1/d814aa34-0bd2-4ecc-af84-995378953a14/hattiesburg-fire-recruits-2.jpg", "/__l5e/assets-v1/b8d01d1d-499d-4f52-a86c-9d640b6bcf6a/hattiesburg-fire-recruits-1.jpg", "/__l5e/assets-v1/37df0884-674d-4968-915c-55c636a0ed9b/hattiesburg-fire-recruits-3.jpg", "/__l5e/assets-v1/811989de-2350-4d04-b0fc-43ac84156d28/hattiesburg-fire-recruits-4.jpg", "/__l5e/assets-v1/3f6658ac-d971-46d9-bc22-59b6f316ce91/hattiesburg-fire-recruits-5.jpg"],
+    imageAlts: ["Hattiesburg Fire Department Recruit Class 2601 stands together at the Hattiesburg Police and Fire Training Academy", "Recruits raise their right hands to take the oath during graduation", "A new firefighter receives his badge pin during the ceremony", "A graduate is pinned as Fire Chief Chris Carr looks on", "Fire Chief Chris Carr speaks at the podium during graduation"],
+    imageCaptions: ["Members of Recruit Class 2601 at the Hattiesburg Police and Fire Training Academy. Photo courtesy of the City of Hattiesburg.", "Recruits take the oath during their Nov. 24 graduation. Photo courtesy of the City of Hattiesburg.", "A new firefighter is pinned during the ceremony. Photo courtesy of the City of Hattiesburg.", "A graduate receives his pin as he joins the department. Photo courtesy of the City of Hattiesburg.", "Hattiesburg Fire Chief Chris Carr addresses graduates and families. Photo courtesy of the City of Hattiesburg."],
+    slug: "hattiesburg-fire-department-recruit-class-2601-graduates",
+    featured: true,
+    original: true,
+    photoSource: "City of Hattiesburg",
+    photoLicense: "Used with permission",
+    photoCaption: "Hattiesburg Fire Department Recruit Class 2601",
+    content: `The Hattiesburg Fire Department is fully staffed with 11 newly minted rescuers who set new records by exceeding training standards.
+
+Recruits were celebrated Nov. 24 after completing 13 weeks of training through the Hattiesburg Fire Academy. The men also surpassed expectations when they earned the highest average on the classroom portion of training in the department's modern history.
+
+"This class set a new standard in the classroom, and its members should be proud of what they accomplished. As they join our crews, they'll continue learning from experienced firefighters and put their training to work for our residents," Hattiesburg Fire Chief Chris Carr said.
+
+Members of Recruit Class 2601 are Michael Compton, Justin Davis, Nicholas Fox, Zhavian Green, Sean Holland, Colin Kean, Brandon Knight, Jacob Leonard, Joseph Patterson, Brant Smith and Alex Ulmer. The department includes about 118 firefighters at eight stations throughout Hattiesburg.
+
+"Bringing the department to full staffing shows what we can accomplish when we recruit and retain people committed to serving Hattiesburg," said Mayor Toby Barker. "These 11 graduates will help us continue providing residents with highly trained firefighters when they need them."
+
+Brent Chennault, chief of the Ellisville Fire Department and a former Hattiesburg firefighter, spoke to the graduates and recalled his time in Hattiesburg before being elevated to chief.
+
+He said he knew how the new firefighters felt just moments before they graduated and urged them to retain that pride and summon it when most needed.
+
+"This may be your proudest moment up until now in your life. Don't lose that pride," Chennault said. "Remember how you feel today walking across the stage with your family here and your friends here. Take pride in all aspects of this job. It's not just this day. Take pride in this department. This is a special place."
+
+Chennault also underscored the need to have empathy while performing the job. No call is routine to the person seeking assistance.
+
+"Every call you go on generally is that person's worst day," he said. "You've got to be able to step back every once in a while. Get in the habit of taking a step back, putting yourself in that person's shoes. It really puts things in perspective and it gives you that compassion."
+
+Speaking during the ceremony, Mayor Barker praised firefighters for embodying unusual traits of service, including the heart to run toward danger when everyone else is running away from it.
+
+"Our gratitude toward our firefighters and other first responders should always be top of mind, but it is especially present during this holiday week," he said just two days before Thanksgiving. "Today marks not just the beginning of a career, but the continuation of a legacy, one built on courage, service and an unwavering commitment to protecting our community."`,
+  },
+  {
+    id: "259",
+    title: "Investing in Innovation: Bank Gift Creates Opportunities for Southern Miss Entrepreneurs",
+    excerpt: "A $250,000 gift from Huntington Bank to the Southern Miss Center for Entrepreneurship will expand startup support for students, faculty and innovators across the region.",
+    category: "business",
+    author: "Hattiesburg Hub Staff",
+    date: "November 30, 2026",
+    image: "/__l5e/assets-v1/91f76c01-f74d-4ba2-891d-2715184edadb/huntington-bank-gift-southern-miss.jpg",
+    images: ["/__l5e/assets-v1/91f76c01-f74d-4ba2-891d-2715184edadb/huntington-bank-gift-southern-miss.jpg"],
+    imageAlts: ["Huntington Bank and Southern Miss leaders hold a $250,000 check in front of The Hatchery sign"],
+    imageCaptions: ["Huntington Bank and Southern Miss leaders present the $250,000 gift at The Hatchery. Photo courtesy of Southern Miss."],
+    slug: "huntington-bank-gift-southern-miss-center-for-entrepreneurship",
+    featured: true,
+    original: true,
+    photoSource: "Southern Miss",
+    photoLicense: "Used with permission",
+    photoCaption: "Huntington Bank gift presentation at Southern Miss",
+    content: `Entrepreneurship emanating from the University of Southern Mississippi is getting a significant boost with a $250,000 grant from Huntington Bank.
+
+The gift to the university's Center for Entrepreneurship will expand entrepreneurial and innovation resources, strengthen startup support and create new opportunities for students, faculty and innovators across the region.
+
+"This is a strategic investment in creating more pathways for promising ideas to grow into meaningful economic and community impact, and we are thrilled to have Huntington Bank alongside us in that work," said James Wilcox, director of the Center for Entrepreneurship.
+
+The new funding will help the Center for Entrepreneurship increase support for ongoing startups while also reaching additional students, faculty and other creators. The goal also includes outreach to researchers and artists whose ideas are often left out of traditional startup networks.
+
+"The University of Southern Mississippi has long played an important role in preparing the next generation of leaders, entrepreneurs and innovators, and we're proud to support the Center for Entrepreneurship's work," said Huntington Bank Division President John Griffith. "By providing students with access to mentorship, resources and real-world experiences, the center is helping turn ideas into action and creating pathways to opportunity that will help strengthen Mississippi for years to come."
+
+Located in the College of Business and Economic Development, the Center for Entrepreneurship connects people with mentors, resources and hands-on experiences to propel promising ideas.
+
+The center's work spans the spectrum to include Mississippi high school students, university students and regional founders looking to develop and launch businesses. The ultimate goal is to strengthen Mississippi's entrepreneurial talent and new economic activity.
+
+"Philanthropic partnerships like this allow us to extend the impact of what we do at Southern Miss well beyond the classroom," said J. Bret Becton, dean of the College of Business and Economic Development. "Huntington Bank's investment strengthens our ability to connect students, faculty and aspiring entrepreneurs with the resources and relationships they need to turn promising ideas into real opportunities."
+
+Huntington Bank is a full-service bank founded in 1866. The Columbus, Ohio-based company has $288 billion in assets with more than 1,400 branches in 21 states.
+
+Griffith said the partnership with Southern Miss reflects a shared commitment to supporting the long-term economic health of Mississippi.
+
+"Fostering strong communities is central to our purpose as a bank, and we believe one of the most meaningful ways we can create opportunity and strengthen our region is by investing in students," he said.`,
+  },
+  {
     id: "258",
     title: "Former State Official and Southern Miss Alum Honored for Decades of Service",
     excerpt: "Southern Miss has dedicated Tom King Plaza to honor the Petal native, former legislator and Southern District transportation commissioner for his longtime service.",
