@@ -41,6 +41,43 @@ export const categories = [
 export const stories: Story[] = [
   // ── ORIGINAL FEATURE STORIES ──
   {
+    id: "261",
+    title: "Hattiesburg New Year's Eve Celebration Continues as Artists Sought for \"Midnight on Front Street\" Poster",
+    excerpt: "Local artists are invited to design the official Midnight on Front Street poster ahead of the Dec. 31 Hub Sign drop, with submissions due Dec. 11.",
+    category: "community",
+    author: "Hattiesburg Hub Staff",
+    date: "December 1, 2026",
+    image: "/__l5e/assets-v1/ddbb72cb-ae1c-437d-b37f-51990c5cec65/midnight-front-street-poster-3.jpg",
+    images: ["/__l5e/assets-v1/ddbb72cb-ae1c-437d-b37f-51990c5cec65/midnight-front-street-poster-3.jpg", "/__l5e/assets-v1/7cee05f8-78d9-4af6-86d1-e5158053feae/midnight-front-street-poster-1.jpg", "/__l5e/assets-v1/d360f60d-b3b9-4e37-bc99-8e817d97f067/midnight-front-street-poster-2.jpg", "/__l5e/assets-v1/02e6457d-049a-4051-b261-9de3d3bfd667/midnight-front-street-poster-4.jpg"],
+    imageAlts: ["Artist Glenda Grubbs stands beside her Midnight on Front Street poster", "An artist and Mayor Toby Barker pose with a painted New Year's Eve poster in front of the Hub Sign emblem", "Mayor Toby Barker and a young artist stand beside the 2021 Midnight on Front Street poster", "An artist and Mayor Toby Barker stand beside the 2024 poster artwork"],
+    imageCaptions: ["Glenda Grubbs with her 2019 Midnight on Front Street poster, \"Happy New Year Hub City.\" Photo courtesy of the City of Hattiesburg.", "Mayor Toby Barker with a past Midnight on Front Street poster artist. Photo courtesy of the City of Hattiesburg.", "Mayor Toby Barker with the artist behind the 2021 poster. Photo courtesy of the City of Hattiesburg.", "Mayor Toby Barker with the artist behind the 2024 poster. Photo courtesy of the City of Hattiesburg."],
+    slug: "midnight-on-front-street-poster-contest-new-years-eve-hattiesburg",
+    featured: true,
+    original: true,
+    photoSource: "City of Hattiesburg",
+    photoLicense: "Used with permission",
+    photoCaption: "Past Midnight on Front Street poster artwork",
+    content: `As millions gather in New York to watch the world-famous New Year's ball drop in Times Square, thousands of others will gather for another closer to home in downtown Hattiesburg.
+
+Hattiesburg's "Midnight on Front Street" continues on New Year's Eve with a grand celebration for everyone. The evening features the "Hub Sign drop" along with a traditional New Year's Eve street party with live music in the heart of downtown.
+
+Organizers are already making plans for the city's Dec. 31 celebration with an opportunity for local artists. Artists are invited to submit their work to create the official poster for Midnight on Front Street.
+
+The theme is "From Then to Now," where artists can take inspiration from the original Hub Sign's illumination in 1912, the revived celebration with the first Hub Sign drop in 2018 and moments from celebrations since.
+
+The winning artist will be announced Dec. 17 with the design printed as a limited-edition poster. The contest is open to Hattiesburg residents of all ages, and each artist may submit one original, unpublished work.
+
+Submissions are due by 5 p.m. Friday, Dec. 11.
+
+All eyes will look up at midnight as the sky shines brightly with the drop of the Hattiesburg Hub Sign and a fireworks celebration to welcome 2027.
+
+The evening is free and open to all ages. Guests under 18 must be accompanied by a parent or guardian. An early confetti countdown begins at 8 p.m. for children. There will also be live entertainment throughout the evening.
+
+Hattiesburg's New Year's tradition dates to 1912 and was revived in 2018. For several years after its debut, the original Hub Sign sat on top of the Ross Building and was lit throughout the night.
+
+The tradition was brought back in 2018 when Mayor Toby Barker gathered a team to bring the tradition back to town. Like the original, thousands gathered downtown, this time to watch a modern LED-lit sign descend from the same location as the original 106 years earlier.`,
+  },
+  {
     id: "260",
     title: "Incoming Hattiesburg Firefighters Set New Records and Strengthen Public Safety Across the City",
     excerpt: "Eleven recruits graduated from the Hattiesburg Fire Academy with the highest classroom average in the department's modern history, bringing the department to full staffing.",
