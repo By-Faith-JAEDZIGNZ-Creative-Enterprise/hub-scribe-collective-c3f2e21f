@@ -19,6 +19,7 @@ export type Database = {
           key: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           key: string
           value: string
@@ -40,6 +41,7 @@ export type Database = {
           subscribed_at: string
           welcome_sent_at: string | null
         }
+        ComputedFields: never
         Insert: {
           email: string
           first_name?: string | null
@@ -73,6 +75,7 @@ export type Database = {
           reviewed: boolean
           submitted_at: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           details: string
