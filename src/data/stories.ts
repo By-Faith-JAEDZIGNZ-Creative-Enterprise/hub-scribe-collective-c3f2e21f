@@ -41,6 +41,47 @@ export const categories = [
 export const stories: Story[] = [
   // ── ORIGINAL FEATURE STORIES ──
   {
+    id: "262",
+    title: "Tiny Treasures Deliver Big Smiles for Christmas at Hattiesburg Pocket Museum",
+    excerpt: "\"The Mouse House: A Very Pocket Christmas\" offers a peek inside Milo the Mouse's newly renovated home in downtown Hattiesburg, on display now through January.",
+    category: "culture",
+    author: "Hattiesburg Hub Staff",
+    date: "December 2, 2026",
+    image: "/__l5e/assets-v1/83f0c571-98d4-4288-84e4-ad682d433540/pocket-museum-mouse-house-feast.jpg",
+    images: ["/__l5e/assets-v1/83f0c571-98d4-4288-84e4-ad682d433540/pocket-museum-mouse-house-feast.jpg", "/__l5e/assets-v1/12d194ca-0d1c-4966-9326-b28dff30fe42/pocket-museum-mouse-house-washroom.jpg", "/__l5e/assets-v1/fd84a3ac-fb20-497f-97f6-ef92b408c85b/pocket-museum-milo-mouse.jpg"],
+    imageAlts: ["A miniature holiday feast with a roast turkey, bread and vegetables on a tiny wooden table inside the Mouse House", "A miniature washroom with a red radio, towels, a mop and a rubber duck inside the Mouse House", "Milo the Mouse in a tan coat and brown hat holding an umbrella"],
+    imageCaptions: ["A tiny holiday feast inside \"The Mouse House: A Very Pocket Christmas.\" Photo courtesy of the Hattiesburg Pocket Museum.", "Quirky details fill Milo's newly renovated home. Photo courtesy of the Hattiesburg Pocket Museum.", "Milo the Mouse has been part of the Pocket Museum since the beginning. Photo courtesy of the Hattiesburg Pocket Museum."],
+    slug: "hattiesburg-pocket-museum-mouse-house-very-pocket-christmas",
+    featured: true,
+    original: true,
+    photoSource: "Hattiesburg Pocket Museum",
+    photoLicense: "Used with permission",
+    photoCaption: "The Mouse House: A Very Pocket Christmas",
+    content: `Take a closer look, because some of the best surprises are the tiniest. At least that's the case when it comes to a whimsical museum tucked away in downtown Hattiesburg.
+
+The Hattiesburg Pocket Museum has unveiled a new display for the Christmas season.
+
+"The Mouse House: A Very Pocket Christmas" is on display now through January. The display offers a peek inside Milo the Mouse's newly renovated home, filled with festive decorations, quirky collectibles and unexpected treasures.
+
+The Hattiesburg Pocket Museum is a free, outdoor miniature museum and interactive art destination.
+
+"This exhibit is a little love letter to the adventures we've shared with our visitors over the past six years," said Vicki Taylor, volunteer curator of the Hattiesburg Pocket Museum. "Milo has been with us from the beginning, and we thought Christmas was the perfect time to invite everyone to peek inside his world."
+
+The idea for the tiny museum began in 2020 when the COVID-19 pandemic shut down the Saenger Theater along with other social gathering places.
+
+As an alternative, the theater's staff along with the Hattiesburg Convention Commission converted a boarded-up window in a back storeroom of the theater into a tiny windowfront museum display.
+
+Soon after, creators added the imaginary Milo. Visitors to the museum will see Milo or a member of his family in every exhibit, if they look closely.
+
+The holiday fun continues throughout the adjacent Pocket Alley with seasonal decorations. Visitors may also participate in the museum's popular Can-You-Find Challenge, searching for hidden objects and unexpected surprises.
+
+The alley also includes the Hattiesburg Pocket Theater, which features short films that complement the Pocket Museum exhibits. The film changes each month.
+
+No reservations are needed, and admission is always free once you find it.
+
+The museum has attracted about 180,000 visitors annually. It has also been shared extensively on social media and featured in several news, art and travel publications, including Forbes, The Washington Post and Southern Living.`,
+  },
+  {
     id: "261",
     title: "Hattiesburg New Year's Eve Celebration Continues as Artists Sought for \"Midnight on Front Street\" Poster",
     excerpt: "Local artists are invited to design the official Midnight on Front Street poster ahead of the Dec. 31 Hub Sign drop, with submissions due Dec. 11.",
