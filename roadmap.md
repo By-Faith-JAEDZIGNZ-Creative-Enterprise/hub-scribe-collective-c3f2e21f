@@ -1,5 +1,9 @@
 # Roadmap
 
+- [ ] Publish Southern Miss cheerleading story (263) with clearly labeled general illustration; verify page and image
+- [ ] Send story 263 email blast to all active subscribers and verify final batches
+- [ ] Submit story 263 branded Facebook graphic and link caption; confirm Zapier acceptance
+
 - [x] Publish William Carey Roberson Auditorium story (247) with 2 WCU photos (exclude Joseph's notes); verify photos
 - [x] Email alert + branded Facebook graphic for stories 246 and 247 (246 sent Oct 29; 247 sent Oct 30 to 382 subscribers)
 

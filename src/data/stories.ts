@@ -41,6 +41,21 @@ export const categories = [
 export const stories: Story[] = [
   // ── ORIGINAL FEATURE STORIES ──
   {
+    id: "263",
+    title: "Nothing to cheer about: Controversy surrounding Southern Miss cheerleading program looms over university",
+    excerpt: "Former Southern Miss cheerleaders allege mistreatment and unreasonable conditions. Southern Miss Athletics says the concerns are being evaluated and relevant information is under review.",
+    category: "sports",
+    author: "Hattiesburg Hub Staff",
+    date: "December 23, 2026",
+    image: "/__l5e/assets-v1/31d8ccb8-053f-418f-86a1-5dc20bc9d7a0/cheerleading-general-illustration.jpg",
+    slug: "southern-miss-cheerleading-program-controversy",
+    featured: true,
+    original: true,
+    photoCaption: "AI-generated general cheerleading illustration. Not a photograph of Southern Miss, its cheerleaders or the events described",
+    photoCredit: "AI-generated general cheerleading illustration",
+    content: "University of Southern Mississippi leaders are actively embroiled in a growing controversy surrounding its cheerleading program as former cheerleaders accuse their coach of mistreatment and unreasonable conditions.\n\nThe issue has quickly gained national attention and placed the Southern Miss cheerleading program under scrutiny.\n\nOne TikTok video from a student and former cheerleader has gone viral with at least 148,000 likes and 5,000 shares. Other videos have also illustrated alleged mistreatment by the program’s leadership.\n\nStudent Raven Pernell says she was forced to quit the program after making a choice between missing one off-season practice or appearing at a mandatory training for a new job.\n\n“As you can see, I chose to go to training. I have the job now, so I had to turn in my gear,” the 21-year-old said in her video. “The reason I'm making a video is not to be mean or to bash or to do anything like that, honestly.”\n\nPernell described program leaders who are less than accommodating to participants who earn no money but spend hours dedicated to the team.\n\nPernell said she transferred to Southern Miss from another college where she was also a cheerleader and juggled work responsibilities with her other commitments.\n\n“Not only did I cheer, I played soccer on another campus. And I worked a job and I went to school. It was a lot but that's what I wanted to do. That's what I can handle. And my coaches allowed that,” Pernell said. “That wasn't the case down here.”\n\nSouthern Miss has responded to the growing controversy with its own social media post.\n\n“Southern Miss Athletics is aware of the concerns being shared across social media regarding the Southern Miss Cheer program. The situation is being evaluated, and all relevant information is being actively reviewed,” officials posted.\n\nMeanwhile, comments and opinions across social media continue to multiply, with some adding their own allegations of harsh treatment while in the program and others dismissing the criticism as overreaction to a disciplined program.\n\nIn addition to Pernell’s video, more former cheerleaders have gone to social media to share their own complaints.\n\nKaylee Saxton and Addison Ausborn posted a nearly 10-minute social media video in which they outlined a list of infractions including extended practice hours above regulation and extreme heat exposure.\n\nThe most serious allegation came from Ausborn, who said she was told to run even after suffering a head injury.\n\n“I was severely concussed and they wanted me to run,” she said.",
+  },
+  {
     id: "262",
     title: "Tiny Treasures Deliver Big Smiles for Christmas at Hattiesburg Pocket Museum",
     excerpt: "\"The Mouse House: A Very Pocket Christmas\" offers a peek inside Milo the Mouse's newly renovated home in downtown Hattiesburg, on display now through January.",
